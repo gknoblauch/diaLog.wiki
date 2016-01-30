@@ -1,0 +1,1 @@
+Welcome to the diaLog UI wiki; this page will detail everything to do with the app's UI.
